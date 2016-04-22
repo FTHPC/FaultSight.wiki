@@ -19,14 +19,17 @@ All of the previously mentioned default graphs can also be created via the custo
 
 Settings
 -----------
-There are three categories in the settings module.
+There are three categories in the settings module:
 
-Highlighting Value
+**Highlighting Value**
+
 On the function page, if the percentage of injections into that line out of the entire function is greater than this value, you can click the line to view more details.
 
-Default Graphs
+**Default Graphs**
+
 These are the graphs that are shown by default on the function page. Note that at the moment, these are all bar graphs.
 
-Custom Constraints
+**Custom Constraints**
+
 The columns from your database to display when selecting custom constraints in the graph creation process.
 
