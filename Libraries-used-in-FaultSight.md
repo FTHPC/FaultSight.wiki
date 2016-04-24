@@ -1,6 +1,3 @@
-### Python
-- [Flask](https://github.com/pallets/flask)
-
 ### CSS/Javascript
 - [Twitter Bootstrap 3](https://github.com/twbs/bootstrap)
 - [bootstrap-treeview](https://github.com/jonmiles/bootstrap-treeview)
