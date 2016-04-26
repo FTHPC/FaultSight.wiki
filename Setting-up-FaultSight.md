@@ -14,3 +14,9 @@ Navigate to the `analysis` directory, and run this command:
 Navigate to the following url in your browser:
 
 http://127.0.0.1:5000/
+
+
+
+
+
+Need a little help? Here's a bit of information on [Using FaultSight](https://github.com/einarhorn/FaultSight/wiki/Using-FaultSight)
